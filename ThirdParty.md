@@ -1,4 +1,4 @@
-# Third-party code in DeepDrill
+# Third-party code
 
 DeepDrill makes use of the following third-party code:
 
